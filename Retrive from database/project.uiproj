@@ -1,0 +1,6 @@
+{
+  "Name": "Retrive from database",
+  "ProjectType": "Process",
+  "Description": "We want to retrive data from a database",
+  "MainFile": "Main.xaml"
+}
